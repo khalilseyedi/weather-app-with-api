@@ -32,6 +32,11 @@ Weather data is provided by WeatherAPI.
 3. Add your WeatherAPI key
 4. Run `index.html`
 
+## Live Demo
+
+[View Live Website](https://khalilseyedi.github.io/weather-app-with-api/)
+
+
 ## Author
 
 Khalil seyedi
